@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white text-ink-950 antialiased;
+  }
+  h1,
+  h2 {
+    @apply font-semibold text-balance;
+    letter-spacing: -0.015em;
+  }
+  h3,
+  h4 {
+    @apply font-semibold text-balance;
+    letter-spacing: -0.015em;
+  }
+  html[lang="zh-CN"] :is(h1, h2, h3, h4) {
+    letter-spacing: 0;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-forest-600 ring-offset-2 ring-offset-white;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
+  .section {
+    @apply py-20 sm:py-28;
+  }
+
+  /* Small label above headings */
+  .eyebrow {
+    @apply text-[13px] font-semibold text-brand-600;
+  }
+  .eyebrow-dark {
+    @apply text-[13px] font-semibold text-white/80;
+  }
+
+  /* Display headings: DM Sans, sentence case */
+  .h-display {
+    @apply font-display text-[2.5rem] font-semibold leading-[1.05] sm:text-[3.5rem] lg:text-[4.25rem];
+    letter-spacing: -0.03em;
+  }
+  .h-section {
+    @apply font-display text-[1.9rem] font-semibold leading-[1.1] sm:text-[2.5rem] lg:text-[2.9rem];
+    letter-spacing: -0.025em;
+  }
+  html[lang="zh-CN"] .h-display {
+    @apply text-[2.4rem] sm:text-6xl;
+    letter-spacing: 0;
+    line-height: 1.22;
+  }
+  html[lang="zh-CN"] .h-section {
+    @apply text-[1.9rem] sm:text-[2.6rem];
+    letter-spacing: 0;
+    line-height: 1.25;
+  }
+  .lead {
+    @apply text-lg leading-relaxed text-ink-600 text-pretty;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-xs font-semibold uppercase tracking-wide transition duration-200 ease-out active:scale-[0.97] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  html[lang="zh-CN"] .btn {
+    @apply text-sm tracking-normal;
+  }
+  .btn > svg {
+    @apply transition-transform duration-200;
+  }
+  .btn:hover > svg:last-child {
+    transform: translateX(3px);
+  }
+  .btn-sm {
+    @apply px-5 py-2.5 text-[11px];
+  }
+  .btn-primary {
+    @apply bg-brand-500 text-white shadow-[0_8px_20px_-10px_rgba(208,49,45,0.7)] hover:bg-brand-600;
+  }
+  .btn-dark {
+    @apply bg-forest-900 text-white hover:bg-forest-700;
+  }
+  .btn-outline {
+    @apply border border-ink-200 bg-white text-ink-950 hover:border-ink-950;
+  }
+  .btn-ghost-dark {
+    @apply border border-white/25 text-white hover:border-white/70 hover:bg-white/5;
+  }
+
+  .card {
+    @apply rounded-[1.75rem] border border-ink-200 bg-white;
+  }
+  .card-hover {
+    @apply transition duration-300 ease-out hover:-translate-y-1 hover:border-ink-300 hover:shadow-lift;
+  }
+  .card-dark {
+    @apply rounded-[1.75rem] border border-white/10 bg-white/[0.06];
+  }
+  .tile {
+    @apply rounded-[1.75rem] bg-sand-100;
+  }
+  .icon-chip {
+    @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-forest-100 text-forest-700;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[13px] font-semibold text-ink-900;
+  }
+  .field-input {
+    @apply block w-full rounded-xl border border-ink-200 bg-white px-3.5 py-2.5 text-[15px] text-ink-950 placeholder:text-ink-400 transition focus:border-forest-600 focus:outline-none focus:ring-4 focus:ring-forest-500/15;
+  }
+  .field-input[aria-invalid="true"] {
+    @apply border-brand-500 focus:border-brand-500 focus:ring-brand-400/20;
+  }
+  .field-error {
+    @apply mt-1.5 text-[13px] font-medium text-brand-600;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-ink-200 bg-white px-3.5 py-1.5 text-[13px] font-medium text-ink-700 transition hover:border-ink-400;
+  }
+  .chip-active {
+    @apply border-forest-900 bg-forest-900 text-white hover:border-forest-900;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11px] font-semibold;
+  }
+  .numeral {
+    @apply font-mono text-sm font-medium text-forest-600;
+  }
+}
+
+/* ───────── Motion ───────── */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+@keyframes dash {
+  to {
+    stroke-dashoffset: -44;
+  }
+}
+
+/* Entrance for content that is on screen at load. Use with style={{ animationDelay }} to stagger. */
+.rise {
+  animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.float {
+  animation: float 6s ease-in-out infinite;
+}
+.route-flow {
+  animation: dash 2.4s linear infinite;
+}
+
+/* Scroll reveal, driven by components/layout/RevealOnScroll.tsx */
+[data-reveal] {
+  transition:
+    opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+[data-reveal="init"] {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .rise,
+  .float,
+  .route-flow {
+    animation: none;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none;
+  }
+}
+
+/* ───────── Photo motion ───────── */
+@keyframes photo-in {
+  from {
+    opacity: 0;
+    transform: scale(1.22);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+@keyframes kenburns {
+  from {
+    transform: scale(1.05) translate(0, 0);
+  }
+  to {
+    transform: scale(1.17) translate(-2.5%, -2%);
+  }
+}
+/* Hero photos: settle in on load, then drift slowly */
+.hero-photo {
+  animation:
+    photo-in 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both,
+    kenburns 22s ease-in-out 1.8s infinite alternate;
+}
+/* Photo panels further down the page: slow drift only */
+.pan-photo {
+  animation: kenburns 26s ease-in-out infinite alternate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo,
+  .pan-photo {
+    animation: none;
+  }
+}
