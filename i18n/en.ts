@@ -82,8 +82,8 @@ export const en = {
   home: {
     hero: {
       eyebrow: "China–Africa trade · Kigali, Rwanda",
-      title: "Your products, on the ground in East Africa.",
-      sub: "A warehouse and showroom in Kigali. You ship, we sell, you get paid.",
+      title: "Connecting Chinese manufacturers to African markets",
+      sub: "Turn excess inventory into new business opportunities.",
       m: {
         label: "I'm a Manufacturer",
         title: "Sell in Africa with a real local partner",
@@ -104,6 +104,23 @@ export const en = {
         ],
         cta: "Browse products",
       },
+    },
+    partner: {
+      intro:
+        "TES Trading International is a cross-border trading platform registered in China and Rwanda, designed to help Chinese manufacturers sell surplus inventory, expand into new markets, and establish a commercial presence in Africa.",
+      warehouse: "We are developing a secure warehouse and showroom in Kigali, Rwanda, where manufacturers can store, display, and sell their products directly to African buyers.",
+      model: "Through our consignment and distribution model, we manage local marketing, inventory, sales, and distribution. Manufacturers receive payment as their products are sold, according to agreed terms.",
+      whyTitle: "Why partner with TES?",
+      why: [
+        "Registered business presence in China and Rwanda",
+        "Secure warehousing and product storage",
+        "Access to wholesale and retail buyers",
+        "Local sales and marketing representation",
+        "Transparent inventory tracking and payment settlement",
+        "Market expansion without establishing your own local office",
+      ],
+      tagline: "You manufacture. We market, sell, and distribute. You get paid.",
+      cta: "Become a Manufacturing Partner",
     },
     pitch: {
       eyebrow: "Why we are different",

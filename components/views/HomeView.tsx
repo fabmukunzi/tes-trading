@@ -66,7 +66,7 @@ export function HomeView() {
             </p>
             <div className="rise mt-9 flex flex-wrap items-center gap-x-8 gap-y-4" style={{ animationDelay: "200ms" }}>
               <Link href="/apply" className="btn btn-primary">
-                {t.common.applyNow}
+                {h.partner.cta}
               </Link>
               <a href="#how-it-works" className="group inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-wide">
                 {t.footer.links.how}
@@ -96,8 +96,40 @@ export function HomeView() {
         </div>
       </section>
 
+      {/* ───────── The opportunity for manufacturers (client-supplied copy) ───────── */}
+      <section id="partner" className="section">
+        <div className="container-page">
+          <div className="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
+            <div>
+              <h2 className="h-section text-ink-950">{h.hero.sub}</h2>
+              <p className="mt-7 text-lg leading-relaxed text-ink-800 text-pretty">{h.partner.intro}</p>
+              <p className="mt-5 leading-relaxed text-ink-600 text-pretty">{h.partner.warehouse}</p>
+              <p className="mt-5 leading-relaxed text-ink-600 text-pretty">{h.partner.model}</p>
+            </div>
+            <div className="tile p-8 sm:p-10">
+              <h3 className="text-xl font-semibold text-ink-950">{h.partner.whyTitle}</h3>
+              <ol className="mt-6 border-t border-ink-200">
+                {h.partner.why.map((item, i) => (
+                  <li key={item} className="flex gap-5 border-b border-ink-200 py-4 text-[15px] font-medium text-ink-900">
+                    <span className="w-6 shrink-0 pt-0.5 font-mono text-sm font-normal text-brand-600">0{i + 1}</span>
+                    {item}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </div>
+          <div className="mt-12 flex flex-col gap-6 rounded-[2rem] bg-brand-500 p-8 text-white sm:p-12 lg:flex-row lg:items-center lg:justify-between">
+            <p className="max-w-2xl text-2xl font-semibold leading-snug sm:text-3xl">{h.partner.tagline}</p>
+            <Link href="/apply" className="btn shrink-0 bg-white text-brand-600 hover:bg-ink-100">
+              {h.partner.cta}
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* ───────── Two paths: flat tiles, no photos ───────── */}
-      <section className="pt-5">
+      <section>
         <div className="container-page grid gap-5 lg:grid-cols-2">
           {paths.map(({ href, copy, red }, i) => (
             <Link
