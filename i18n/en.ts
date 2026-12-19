@@ -106,6 +106,9 @@ export const en = {
       },
     },
     partner: {
+      market: "500 million market",
+      title: "You manufacture. We find the customers.",
+      lead: "Chinese manufacturers and businesses looking to enter the African market can connect directly with our registered partner office in China, giving them confidence and peace of mind. Our team in Africa handles market development, customer acquisition, sales, and distribution, providing a reliable bridge between Chinese manufacturers and African buyers.",
       intro:
         "TES Trading International is a cross-border trading platform registered in China and Rwanda, designed to help Chinese manufacturers sell surplus inventory, expand into new markets, and establish a commercial presence in Africa.",
       warehouse: "We are developing a secure warehouse and showroom in Kigali, Rwanda, where manufacturers can store, display, and sell their products directly to African buyers.",

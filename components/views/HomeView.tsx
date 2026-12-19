@@ -101,8 +101,10 @@ export function HomeView() {
         <div className="container-page">
           <div className="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
             <div>
-              <h2 className="h-section text-ink-950">{h.hero.sub}</h2>
-              <p className="mt-7 text-lg leading-relaxed text-ink-800 text-pretty">{h.partner.intro}</p>
+              <p className="inline-flex rounded-full bg-forest-100 px-4 py-1.5 text-sm font-semibold text-brand-600">{h.partner.market}</p>
+              <h2 className="h-section mt-5 text-ink-950">{h.partner.title}</h2>
+              <p className="mt-7 text-lg leading-relaxed text-ink-800 text-pretty">{h.partner.lead}</p>
+              <p className="mt-5 leading-relaxed text-ink-600 text-pretty">{h.partner.intro}</p>
               <p className="mt-5 leading-relaxed text-ink-600 text-pretty">{h.partner.warehouse}</p>
               <p className="mt-5 leading-relaxed text-ink-600 text-pretty">{h.partner.model}</p>
             </div>
