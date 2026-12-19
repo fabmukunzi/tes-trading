@@ -302,7 +302,7 @@ export const en = {
       title: "Why East Africa, and why now",
       sub: "A young, urbanising population is buying its first appliances, tools and solar systems. Most of it is made in China, but very little is sold by the manufacturer.",
       items: [
-        { figure: "300M+", title: "Consumers in the EAC", body: "Eight member states in one customs union, with a common external tariff." },
+        { figure: "500M+", title: "Consumers across Africa", body: "We start in East Africa: eight EAC member states in one customs union." },
         { figure: "~19 yrs", title: "Median age", body: "One of the youngest populations in the world, forming new households every year." },
         { figure: "No. 1", title: "China is Africa's largest trading partner", body: "Buyers already know and trust Chinese-made goods. They lack a reliable local source." },
         { figure: "Kigali", title: "A stable, business-friendly hub", body: "Fast company registration, low corruption and road links to five neighbouring countries." },

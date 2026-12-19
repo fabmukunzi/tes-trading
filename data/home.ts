@@ -16,9 +16,9 @@ export const stats: { value: L | string; label: L; note: L }[] = [
     note: { en: "Rwanda first", zh: "首站卢旺达" },
   },
   {
-    value: "300M+",
-    label: { en: "Consumers across the EAC region", zh: "东非共同体区域消费人口" },
-    note: { en: "Approximate, incl. DRC", zh: "约数，含刚果（金）" },
+    value: "500M+",
+    label: { en: "Consumers across Africa", zh: "非洲消费人口" },
+    note: { en: "Starting in East Africa", zh: "首站东非" },
   },
   {
     value: { en: "30 days", zh: "30 天" },
